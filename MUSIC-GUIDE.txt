@@ -1,0 +1,20 @@
+GUÍA DE MÚSICA
+==============
+
+MEMORIA 01
+Archivo: assets/music/music-01.mp3
+Canción: So High School — Taylor Swift
+Comienza en: 0:42
+
+MEMORIA 02
+Archivo: assets/music/music-02.mp3
+Canción: I Knew It, I Knew You — Taylor Swift
+Comienza en: 1:12
+
+MEMORIA 03
+Archivo: assets/music/music-03.mp3
+Canción: Me Gustas Natural — Eladio Carrión ft. Rels B
+Comienza en: 0:24
+
+Las memorias 04 a 08 quedan listas para recibir una canción distinta cuando la
+elijas. No cambies los nombres de los archivos ni muevas la carpeta music.

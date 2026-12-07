@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Un pequeño scrapbook de Marko para Kiomi: seis meses de recuerdos desbloqueados."
+    />
+    <meta name="theme-color" content="#24113d" />
+    <title>6 meses de nosotros · Marko + Kiomi</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="pixel-sky" aria-hidden="true"></div>
+    <div class="sunset-glow" aria-hidden="true"></div>
+
+    <main class="game-shell" aria-label="Scrapbook de seis meses para Kiomi">
+      <header class="game-bar">
+        <p class="game-brand">MIKO &amp; FUGI PRESENTAN</p>
+        <div class="game-stats">
+          <p class="heart-score" aria-live="polite">
+            <span aria-hidden="true">♥</span>
+            <span class="sr-only">Recuerdos encontrados:</span>
+            <span id="heartCount">0</span>/25
+          </p>
+          <button class="sound-button" id="soundButton" type="button" aria-pressed="true">
+            MÚSICA: ON
+          </button>
+        </div>
+      </header>
+
+      <section class="screen title-screen is-active" id="titleScreen" aria-labelledby="mainTitle">
+        <div class="title-art-wrap">
+          <img
+            class="title-art"
+            src="assets/ui/miko-fugi-scrapbook.png"
+            alt="Miko y Fugi mirando juntos un scrapbook"
+          />
+        </div>
+
+        <div class="save-chip">ARCHIVO DE PARTIDA · 06</div>
+        <h1 id="mainTitle">6 MESES<br /><span>CONOCIÉNDONOS</span></h1>
+        <p class="player-names">MARKO <span aria-hidden="true">♥</span> KIOMI</p>
+        <p class="relationship-time">Nos conocimos el 07/06/2026 · Dijimos lo que sentíamos el 06/08/2026</p>
+
+        <button class="pixel-button start-button" id="startButton" type="button">
+          <span aria-hidden="true">▶</span> DESDE EL PRINCIPIO
+        </button>
+        <button class="text-button" id="continueButton" type="button">IR A LOS RECUERDOS NUEVOS ♥</button>
+        <p class="control-hint">Puedes tocar, deslizar o usar las flechas del teclado.</p>
+      </section>
+
+      <section class="screen memory-screen" id="memoryScreen" aria-labelledby="memoryTitle" hidden>
+        <div class="quest-row">
+          <div>
+            <p class="mini-label">CAPÍTULO ACTUAL</p>
+            <p class="level-label" id="levelLabel">MEMORIA 01 / 25</p>
+          </div>
+          <div class="progress-dots" id="progressDots" aria-label="Elegir un recuerdo"></div>
+        </div>
+
+        <article class="memory-card" id="memoryCard">
+          <p class="memory-date" id="memoryDate" hidden></p>
+          <div class="memory-photo-column">
+            <div class="photo-gallery" id="photoGallery"></div>
+            <p class="photo-caption" id="photoCaption"></p>
+            <div class="music-now" id="musicNow" hidden>
+              <span>AHORA SUENA</span>
+              <strong id="musicTitle"></strong>
+            </div>
+          </div>
+
+          <div class="memory-copy">
+            <p class="memory-tag" id="memoryTag"></p>
+            <h2 id="memoryTitle"></h2>
+            <p class="memory-text" id="memoryText"></p>
+            <div class="item-found">
+              <span class="item-heart" aria-hidden="true">♥</span>
+              <div>
+                <span>ITEM ENCONTRADO</span>
+                <strong id="itemName"></strong>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <nav class="memory-controls" aria-label="Navegar los recuerdos">
+          <button class="pixel-button secondary" id="previousButton" type="button">
+            <span aria-hidden="true">◀</span> ANTERIOR
+          </button>
+          <button class="pixel-button" id="nextButton" type="button">
+            SIGUIENTE <span aria-hidden="true">▶</span>
+          </button>
+        </nav>
+      </section>
+
+      <section class="screen ending-screen" id="endingScreen" aria-labelledby="endingTitle" hidden>
+        <div class="ending-badge">7 DE DICIEMBRE DE 2026</div>
+        <h2 id="endingTitle">PARA MI NIÑA DE CRISTAL</h2>
+
+        <div class="letter-card">
+          <p>Mi chinita,</p>
+          <p>Si pudiera volver a ese 7 de junio, cuando me estabas enseñando un TikTok y yo apenas le hacía caso al video por estar mirándote, me daría risa saber en qué iba a acabar ese besito en el cachete. Mira cómo me tienes seis meses después, mandándote besos por un celular que se cae y extrañándote hasta cuando te acabo de colgar.</p>
+          <p>El otro día salí a trabajar pensando en que estabas malita. Me daban unas ganas de estar en Lima, llevarte algo calentito y meterme a tu lado. Hay mañanas en que apenas me alcanza el tiempo para escribirte, amor, pero hasta en esas voy pensando en qué te quiero contar cuando por fin te llame.</p>
+          <p>Cuando vuelva a verte, dame un ratito antes de sacar el celular para la foto. Quiero abrazarte bien, darte el beso que te debo y escucharte reír aquí cerquita. Después sí, tómame todas las fotos con cara de sonso que quieras.</p>
+          <p class="letter-highlight">Te amo más que ayer y mucho menos que mañana.</p>
+          <p class="letter-signature">Felices seis meses de conocernos, mi Cafecita.<br>Tu Marko ♥</p>
+        </div>
+        <details class="old-letter"><summary>Volver a leer mi carta de los tres meses</summary>
+        <div class="letter-card">
+          <p>Kiomi,</p>
+          <p>
+            Tres meses suenan como poco tiempo, pero contigo han cabido demasiados recuerdos,
+            llamadas, risas y momentos que ya se sienten importantes para mí. El 6 de agosto
+            dejamos de guardarnos lo que sentíamos y lo dijimos en voz alta. Desde entonces
+            nos convertimos en este <em>casi algo</em> tan nuestro: sin tener todavía todas las
+            respuestas, pero eligiéndonos todos los días.
+          </p>
+          <p>
+            Gracias por hacer mis días más bonitos, por acompañarme incluso desde lejos y por
+            ser alguien con quien puedo hablar, reírme, molestarte y simplemente ser yo. Estas
+            fotos no son todos nuestros recuerdos, solo algunos de mis favoritos. Y si depende
+            de mí, este scrapbook apenas está empezando.
+          </p>
+          <p class="letter-highlight">Te quiero más que ayer y mucho menos que mañana.</p>
+          <p class="letter-signature">Feliz 3 meses, Cafecita.<br />— Marko</p>
+        </div>
+
+        </details>
+        <div class="ending-actions">
+          <button class="pixel-button save-button" id="saveButton" type="button">
+            GUARDAR PARTIDA ♥
+          </button>
+          <button class="text-button" id="replayButton" type="button">VOLVER A VER LOS RECUERDOS</button>
+        </div>
+        <p class="save-message" id="saveMessage" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <dialog class="photo-dialog" id="photoDialog" aria-label="Foto del recuerdo en tamaño completo">
+      <button class="dialog-close" id="dialogClose" type="button" aria-label="Cerrar foto">×</button>
+      <img id="dialogImage" alt="" />
+      <p id="dialogCaption"></p>
+    </dialog>
+
+    <audio id="pageMusic" preload="auto"></audio>
+
+    <div class="heart-burst" id="heartBurst" aria-hidden="true"></div>
+    <p class="sr-only" id="screenAnnouncement" aria-live="assertive"></p>
+  </body>
+</html>

@@ -1,0 +1,3 @@
+Pon aquí tus fotos. La memoria 2 usa photo-02a.jpg, photo-02b.jpg,
+photo-02c.jpg y photo-02d.jpg; las demás usan un solo archivo.
+Lee ../../PHOTO-GUIDE.txt para saber qué foto combina con cada recuerdo.
